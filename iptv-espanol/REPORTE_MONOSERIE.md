@@ -1,6 +1,6 @@
 # Disponibilidad de canales monoserie
 
-Auditoría UTC: 2026-11-07
+Auditoría UTC: 2026-11-08
 
 La clasificación temática viene de las fuentes oficiales/catálogo editorial.
 La prueba HLS indica acceso desde GitHub, no transmisión continua ni acceso en Ecuador.
@@ -35,7 +35,7 @@ La prueba HLS indica acceso desde GitHub, no transmisión continua ni acceso en 
 | 📺 24/7 • Anime | One Piece 24/7 | OnePiece.us@Spain | up |
 | 📺 24/7 • Anime | Pokémon 24/7 |  | up |
 | 📺 24/7 • Anime | Pokémon 24/7 |  | up |
-| 📺 24/7 • Anime | Pokémon 24/7 |  | up |
+| 📺 24/7 • Anime | Pokémon 24/7 |  | unknown |
 | 📺 24/7 • Anime | Pokémon 24/7 |  | up |
 | 📺 24/7 • Anime | Pokémon 24/7 |  | up |
 | 📺 24/7 • Anime | Pokémon 24/7 |  | up |
@@ -50,16 +50,16 @@ La prueba HLS indica acceso desde GitHub, no transmisión continua ni acceso en 
 | 📺 24/7 • Infancia | El Chavo 24/7 | ElChavoTV.mx@HD | up |
 | 📺 24/7 • Infancia | Garfield y sus amigos 24/7 | GarfieldandFriends.us@US | up |
 | 📺 24/7 • Infancia | Garfield y sus amigos 24/7 | GarfieldandFriends.us@US | up |
-| 📺 24/7 • Infancia | Hey Arnold! 24/7 | HeyArnold.us@LatAm | up |
+| 📺 24/7 • Infancia | Hey Arnold! 24/7 | HeyArnold.us@LatAm | unknown |
 | 📺 24/7 • Infancia | iCarly 24/7 |  | up |
 | 📺 24/7 • Infancia | iCarly 24/7 | iCarly.se@SE | up |
 | 📺 24/7 • Infancia | iCarly 24/7 | iCarly.se@DK | up |
 | 📺 24/7 • Infancia | iCarly 24/7 | iCarly.se@NO | up |
 | 📺 24/7 • Infancia | iCarly 24/7 | iCarly.us@BR | up |
-| 📺 24/7 • Infancia | iCarly 24/7 | iCarly.us@LatAm | up |
+| 📺 24/7 • Infancia | iCarly 24/7 | iCarly.us@LatAm | unknown |
 | 📺 24/7 • Infancia | iCarly 24/7 | iCarly.us@SD | up |
 | 📺 24/7 • Infancia | iCarly 24/7 | SuperiCarly.us@Italy | up |
-| 📺 24/7 • Infancia | Kenan & Kel 24/7 | KenanKel.us@LatAm | up |
+| 📺 24/7 • Infancia | Kenan & Kel 24/7 | KenanKel.us@LatAm | unknown |
 | 📺 24/7 • Infancia | Kenan & Kel 24/7 | KenanKel.us@BR | up |
 | 📺 24/7 • Infancia | Las Tortugas Ninja 24/7 | LasTortugasNinja.us@LatAm | up |
 | 📺 24/7 • Infancia | Las Tortugas Ninja 24/7 |  | up |
@@ -73,14 +73,14 @@ La prueba HLS indica acceso desde GitHub, no transmisión continua ni acceso en 
 | 📺 24/7 • Infancia | Rugrats 24/7 | Rugrats.de@ES | up |
 | 📺 24/7 • Infancia | Rugrats 24/7 | Rugrats.us@LatAm | up |
 | 📺 24/7 • Infancia | Teletubbies 24/7 |  | unknown |
-| 📺 24/7 • Infancia | Teletubbies 24/7 | Teletubbies.uk@SD | up |
+| 📺 24/7 • Infancia | Teletubbies 24/7 | Teletubbies.uk@SD | unknown |
 | 📺 24/7 • Infancia | Teletubbies 24/7 | Teletubbies.uk@SD | up |
 | 📺 24/7 • Infancia | Teletubbies 24/7 | Teletubbies.uk@SD | up |
 | 📺 24/7 • Infancia | Tom y Jerry 24/7 | TomAndJerry.do@HD | up |
 | 📺 24/7 • Infancia | Winx Club 24/7 |  | up |
 | 📺 24/7 • Novelas | ¿Qué culpa tiene Fatmagül? 24/7 |  | unknown |
 | 📺 24/7 • Series | 3Cat Plats Bruts 24/7 | 3CatPlatsbruts.es@SD | up |
-| 📺 24/7 • Series | Acapulco Shore 24/7 | AcapulcoShore.us@LatAm | up |
+| 📺 24/7 • Series | Acapulco Shore 24/7 | AcapulcoShore.us@LatAm | unknown |
 | 📺 24/7 • Series | Acapulco Shore 24/7 | AcapulcoShore.us@US | up |
 | 📺 24/7 • Series | Ana y los 7 24/7 | Anaylos7.us@Spain | up |
 | 📺 24/7 • Series | CSI: Miami 24/7 | CSIMiami.us@SD | up |
@@ -96,11 +96,11 @@ La prueba HLS indica acceso desde GitHub, no transmisión continua ni acceso en 
 | 📺 24/7 • Series | Medium 24/7 | Medium.se@SE | up |
 | 📺 24/7 • Series | Medium 24/7 | Medium.se@DK | up |
 | 📺 24/7 • Series | Medium 24/7 | Medium.se@NO | up |
-| 📺 24/7 • Series | NCIS 24/7 | NCIS.se@DK | up |
+| 📺 24/7 • Series | NCIS 24/7 | NCIS.se@DK | unknown |
 | 📺 24/7 • Series | NCIS 24/7 | NCIS.us@BR | up |
-| 📺 24/7 • Series | NCIS 24/7 | NCIS.us@CA | up |
+| 📺 24/7 • Series | NCIS 24/7 | NCIS.us@CA | unknown |
 | 📺 24/7 • Series | NCIS 24/7 | NCIS.us@LatAm | up |
-| 📺 24/7 • Series | Star Trek: Voyager 24/7 | StarTrekVoyager.de@IT | up |
+| 📺 24/7 • Series | Star Trek: Voyager 24/7 | StarTrekVoyager.de@IT | unknown |
 | 📺 24/7 • Series | Star Trek: Voyager 24/7 | StarTrekVoyager.us@SD | up |
-| 📺 24/7 • Series | The Walking Dead 24/7 |  | up |
+| 📺 24/7 • Series | The Walking Dead 24/7 |  | unknown |
 | 📺 24/7 • Series | The Walking Dead 24/7 | TheWalkingDeadenEspanol.us@SD | up |
