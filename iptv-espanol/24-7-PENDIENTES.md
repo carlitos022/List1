@@ -8,6 +8,7 @@ Estas series NO se inventan ni se mezclan con canales de género. Se incorporar�
 - Pingu
 - Coraje el perro cobarde
 - El laboratorio de Dexter
+- Tom y Jerry
 - Scooby-Doo
 - Los Picapiedra
 - Los Supersónicos
