@@ -3,18 +3,18 @@
   "fuentes": {
     "spa.m3u": {
       "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
-      "sha256": "c07df5531811c7e005bfc3aa9c9037e3f8f9edf8fc33d7e715b4065e3cf5fd3a",
-      "entradas": 2419
+      "sha256": "9e2594714e721fd2e706211218cdd801e36cb24e145bf63c5e6b331af47e999d",
+      "entradas": 2462
     },
     "movies.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
-      "sha256": "1934873d75d8408ec11185d867ccb8ff6239b1d601e03b7df2bb965d5af7f8b1",
-      "entradas": 734
+      "sha256": "e643b8a2b372980ccb465eae66f4e9412301dba6e800829b6ed98a1d7e663712",
+      "entradas": 739
     },
     "series.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/series.m3u",
-      "sha256": "92830687f3a84aa2b6059e32f5175d641511ae7376ee40572c60a0e167c85fc3",
-      "entradas": 468
+      "sha256": "4bd1bd4ff42a1719dc2b97bcbd71fe810fd78685198031025e79cfdd23cdc702",
+      "entradas": 463
     },
     "playlist.m3u8": {
       "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
@@ -23,23 +23,23 @@
     },
     "kids.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/kids.m3u",
-      "sha256": "7ed8a3a843c4b89d2449b1f2cf1e96f0bca360e844b13732de7e32a32193b138",
-      "entradas": 455
+      "sha256": "2baa94e12108ddd3f7e8cf480b34f633d14c9c451234ff55274a60e4f0366a88",
+      "entradas": 451
     },
     "animation.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/animation.m3u",
-      "sha256": "35afd495e267c427146b73921cafe44d396d403a6c356e04fa8058bd6b2c12c0",
-      "entradas": 171
+      "sha256": "074fcdd5434e05f0c57b1ce8e91c6c53b0126211ea5b3de33c4633e3b06f2212",
+      "entradas": 182
     },
     "comedy.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/comedy.m3u",
-      "sha256": "bb46687697043d551021ae6d6146757fa37f023453b46b6e6167211816b0d656",
-      "entradas": 182
+      "sha256": "76db8bba50bf35566d7fbd52b3d6f7bc2d17b1ccbcc9e1b941b01cc84a502c27",
+      "entradas": 187
     },
     "index.m3u": {
       "url": "https://iptv-org.github.io/iptv/index.m3u",
-      "sha256": "5c10e59ed9a96a1e1ddcec44cee848c1afb21958d30c3cdab53be5255dfaee98",
-      "entradas": 11435
+      "sha256": "46669455311ebe9bd86eee4c5b1e9a16be73a2f8cf347da2898d9c18ce891677",
+      "entradas": 11465
     },
     "mx_pluto.m3u": {
       "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx_pluto.m3u",
