@@ -1,6 +1,6 @@
 # Disponibilidad de canales monoserie
 
-Auditoría UTC: 2026-12-10
+Auditoría UTC: 2026-12-11
 
 La clasificación temática viene de las fuentes oficiales/catálogo editorial.
 La prueba HLS indica acceso desde GitHub, no transmisión continua ni acceso en Ecuador.
@@ -36,7 +36,7 @@ La prueba HLS indica acceso desde GitHub, no transmisión continua ni acceso en 
 | 📺 24/7 • Anime | Pokémon 24/7 |  | up |
 | 📺 24/7 • Anime | Pokémon 24/7 |  | up |
 | 📺 24/7 • Anime | Sailor Moon 24/7 |  | up |
-| 📺 24/7 • Infancia | Avatar: La Leyenda de Aang 24/7 | Avatar.de@GB | unknown |
+| 📺 24/7 • Infancia | Avatar: La Leyenda de Aang 24/7 | Avatar.de@GB | up |
 | 📺 24/7 • Infancia | Avatar: La Leyenda de Aang 24/7 | Avatar.se@DK | up |
 | 📺 24/7 • Infancia | Avatar: La Leyenda de Aang 24/7 | AvatarLaLeyendadeAang.us@LatAm | up |
 | 📺 24/7 • Infancia | Bob Esponja 24/7 | BobEsponja.de@ES | up |
