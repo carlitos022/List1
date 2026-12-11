@@ -1,26 +1,26 @@
 Fuente: https://iptv-org.github.io/iptv/languages/spa.m3u
-Canales procesados: 2463
-Entradas locales lista TV: 2003
-Entradas tematicas lista TV: 781
+Canales procesados: 2479
+Entradas locales lista TV: 2015
+Entradas tematicas lista TV: 792
 Señales temáticas adicionales: 33
-Películas adicionales: 66
-Series adicionales: 50
+Películas adicionales: 67
+Series adicionales: 51
 Canales monoserie 24/7 identificados: 88
 Hallazgos internacionales de series: 117
 Canales Free-TV en español: 2029
 
-🌐 Otros en espanol: 460
+🌐 Otros en espanol: 464
 🇩🇴 Republica Dominicana: 249
 🇨🇱 Chile: 204
 🇦🇷 Argentina: 202
-🇪🇸 España: 188
+🇪🇸 España: 195
 🇵🇪 Peru: 184
 🇲🇽 Mexico: 183
 🇨🇴 Colombia: 141
 🇧🇴 Bolivia: 89
 🇻🇪 Venezuela: 84
+🇪🇨 Ecuador: 83
 🇭🇳 Honduras: 81
-🇪🇨 Ecuador: 79
 🇵🇾 Paraguay: 69
 🇨🇷 Costa Rica: 66
 🇬🇹 Guatemala: 64
@@ -28,5 +28,5 @@ Canales Free-TV en español: 2029
 🇵🇷 Puerto Rico: 25
 🇵🇦 Panama: 23
 🇳🇮 Nicaragua: 20
-🇺🇾 Uruguay: 11
+🇺🇾 Uruguay: 12
 🇨🇺 Cuba: 4
