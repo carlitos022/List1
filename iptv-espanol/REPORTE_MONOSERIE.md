@@ -1,6 +1,6 @@
 # Disponibilidad de canales monoserie
 
-Auditoría UTC: 2026-12-11
+Auditoría UTC: 2026-12-12
 
 La clasificación temática viene de las fuentes oficiales/catálogo editorial.
 La prueba HLS indica acceso desde GitHub, no transmisión continua ni acceso en Ecuador.
@@ -81,9 +81,9 @@ La prueba HLS indica acceso desde GitHub, no transmisión continua ni acceso en 
 | 📺 24/7 • Series | Curro Jiménez 24/7 | CurroJimenez.us@Spain | up |
 | 📺 24/7 • Series | El Comisario 24/7 | ElComisario.us@Spain | up |
 | 📺 24/7 • Series | El encantador de perros 24/7 | Elencantadordeperros.us@Spain | up |
-| 📺 24/7 • Series | El encantador de perros 24/7 | Elencantadordeperros.us@Spain | up |
+| 📺 24/7 • Series | El encantador de perros 24/7 |  | up |
 | 📺 24/7 • Series | Los asesinatos de Midsomer 24/7 | LosAsesinatosdeMidsomer.us@Spain | up |
-| 📺 24/7 • Series | Los asesinatos de Midsomer 24/7 | LosAsesinatosdeMidsomer.us@Spain | up |
+| 📺 24/7 • Series | Los asesinatos de Midsomer 24/7 |  | up |
 | 📺 24/7 • Series | Medium 24/7 | Medium.de@ES | up |
 | 📺 24/7 • Series | Medium 24/7 | Medium.se@SE | up |
 | 📺 24/7 • Series | Medium 24/7 | Medium.se@DK | up |
