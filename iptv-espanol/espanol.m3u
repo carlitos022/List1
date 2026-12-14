@@ -246,6 +246,8 @@ http://cpd.bailen.tv:8080/Playlist_CANAL_24H/playlist.m3u8
 https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8
 #EXTINF:-1 tvg-id="Canal2000.es@SD" tvg-logo="https://i.imgur.com/9RoBASf.png" group-title="🇪🇸 España • 📺 General",Canal 2000 (720p) [Not 24/7]
 http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8
+#EXTINF:-1 tvg-id="Canal25TVBarbastro.es@SD" tvg-logo="https://i.imgur.com/p6YA5k0.png" group-title="🇪🇸 España • 📺 General",Canal 25 TV Barbastro (1080p)
+https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8
 #EXTINF:-1 tvg-id="Canal33Madrid.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Logo_Canal_33_Madrid_2025.jpg/960px-Logo_Canal_33_Madrid_2025.jpg" group-title="🇪🇸 España • 📺 General",Canal 33 Madrid (720p)
 https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Catalunya.es@SD" tvg-logo="https://i.imgur.com/tQh8C3s.png" group-title="🇪🇸 España • 📺 General",Canal 4 Catalunya (1080p)
@@ -256,6 +258,10 @@ https://5caf24a595d94.streamlock.net:1937/8110/8110/playlist.m3u8
 https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Tenerife.es@Main" tvg-logo="https://i.imgur.com/Egymir4.png" group-title="🇪🇸 España • 📺 General",Canal 4 Tenerife
 https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8
+#EXTINF:-1 tvg-id="Canal45Andujar.es@SD" tvg-logo="https://i.imgur.com/yEfSnGt.png" group-title="🇪🇸 España • 📺 General",Canal 45 Andujar (576p)
+https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
+#EXTINF:-1 tvg-id="Canal56Castellon.es@SD" tvg-logo="https://i.imgur.com/pwRVbCz.png" group-title="🇪🇸 España • 📺 General",Canal 56 Castellon (576p) [Not 24/7]
+https://videos.canal56.com/directe/stream/index.m3u8
 #EXTINF:-1 tvg-id="CanalCoinTV.es@SD" tvg-logo="https://i.imgur.com/3QPJIpa.png" group-title="🇪🇸 España • 📺 General",Canal Coin TV
 https://canalcoin.garjim.es/hls/directo.m3u8
 #EXTINF:-1 tvg-id="CanalMalagaRTV.es@SD" tvg-logo="https://i.imgur.com/QSUOxtM.png" group-title="🇪🇸 España • 📺 General",Canal Malaga RTV (720p) [Not 24/7]
@@ -264,6 +270,8 @@ https://canalmalaga-tv-live.flumotion.com/playlist.m3u8
 https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalSierradeCadiz.es@SD" tvg-logo="https://i.imgur.com/94rn7pb.png" group-title="🇪🇸 España • 📺 General",Canal Sierra de Cadiz (1080p) [Not 24/7]
 https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
+#EXTINF:-1 tvg-id="CanalCostaHuelva.es@SD" tvg-logo="https://i.imgur.com/ap4FmYb.png" group-title="🇪🇸 España • 📺 General",CanalCosta Huelva (1080p)
+https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="CostaNoroesteTVSanlucardeBarrameda.es@SD" tvg-logo="https://i.imgur.com/iM9AN6Z.png" group-title="🇪🇸 España • 📺 General",Costa Noroeste TV Sanlucar de Barrameda (1080p) [Not 24/7]
 https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8
 #EXTINF:-1 tvg-id="DiezTVLasVillas.es@SD" tvg-logo="https://i.imgur.com/QTA40lP.png" group-title="🇪🇸 España • 📺 General",Diez TV Las Villas (1080p)
@@ -341,6 +349,13 @@ https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
 #EXTINF:-1 tvg-id="RTVManilva.es@SD" tvg-logo="https://i.imgur.com/zKgrnXx.png" http-referrer="https://player.castr.com/live_e2ae1780dc2a11eca660b7b17b7952a5" group-title="🇪🇸 España • 📺 General",RTV Manilva (1080p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://player.castr.com/live_e2ae1780dc2a11eca660b7b17b7952a5
 https://stream.castr.com/627a72d21914543be01c1720/live_e2ae1780dc2a11eca660b7b17b7952a5/index.m3u8
+#EXTINF:-1 tvg-id="SalTelevisionCadiz.es@SD" tvg-logo="https://i.imgur.com/7ewYJ4Y.jpg" group-title="🇪🇸 España • 📺 General",Sal Television Cadiz
+https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TEFEivissaiFormentera.es@SD" tvg-logo="https://i.imgur.com/WVVIDoA.png" group-title="🇪🇸 España • 📺 General",TEF Eivissa i Formentera
+https://tef.servertv.online:3268/live/teflive.m3u8
+#EXTINF:-1 tvg-id="Tele7Bizkaia.es@SD" tvg-logo="https://i.imgur.com/JcuV9ZE.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="🇪🇸 España • 📺 General",Tele 7 Bizkaia (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleElx.es@SD" tvg-logo="https://i.imgur.com/w5NTWpl.png" group-title="🇪🇸 España • 📺 General",Tele Elx (1080p)
 https://tvdirecto.teleelx.es/stream/teleelx.m3u8
 #EXTINF:-1 tvg-id="TeleSafor.es@SD" tvg-logo="https://i.imgur.com/EowJfr0.png" group-title="🇪🇸 España • 📺 General",Tele Safor (720p) [Not 24/7]
@@ -359,10 +374,14 @@ https://video1.lhdserver.es/teleribera/live.m3u8
 #EXTINF:-1 tvg-id="TeleVigo.es@SD" tvg-logo="https://i.imgur.com/4iVmlFa.png" http-referrer="http://www.televigo.com" group-title="🇪🇸 España • 📺 General",TeleVigo (1080p) [Not 24/7]
 #EXTVLCOPT:http-referrer=http://www.televigo.com
 https://cloud.fastchannel.es/mic/manifiest/hls/televigo/televigo.m3u8
+#EXTINF:-1 tvg-id="TelevisionArandadeDuero.es@SD" tvg-logo="https://i.imgur.com/FwIIdKG.png" group-title="🇪🇸 España • 📺 General",Television Aranda de Duero (720p)
+https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8
 #EXTINF:-1 tvg-id="TelevisiondeSanVicente.es@SD" tvg-logo="https://i.imgur.com/oLnrf0d.png" group-title="🇪🇸 España • 📺 General",Television de San Vicente (1080p)
 https://emision.arpamedia.es:4343/hls/tvsanvicenteweb.m3u8
 #EXTINF:-1 tvg-id="TenerifePlusTV.es@Main" tvg-logo="https://www.tenerifeplus.tv/assets/logo/tfplus.svg" group-title="🇪🇸 España • 📺 General",Tenerife Plus TV
 https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
+#EXTINF:-1 tvg-id="TorrevisionAlhaurindelaTorre.es@SD" tvg-logo="https://i.imgur.com/3Kb01OO.png" group-title="🇪🇸 España • 📺 General",Torrevision Alhaurin de la Torre
+https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TuyaLaJandaTelevision.es@SD" tvg-logo="https://tuyatv.com/wp-content/uploads/2023/11/Tuya-TV-La-Janda-en-directo-Online-1-400x225.png" group-title="🇪🇸 España • 📺 General",Tuya La Janda Television (720p)
 https://nimble.tuyapro.es/app/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAlmassora.es@SD" tvg-logo="https://i.imgur.com/syeJXGh.png" group-title="🇪🇸 España • 📺 General",TV Almassora (1080p)
@@ -464,26 +483,10 @@ http://185.47.212.25:8080/24h_HD/index.m3u8
 https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
 #EXTINF:-1 tvg-id="CanalSurNoticias.es@SD" tvg-logo="https://i.imgur.com/A3JscwS.png" group-title="🇪🇸 España • 📁 News;Public",Canal Sur Noticias
 https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal25TVBarbastro.es@SD" tvg-logo="https://i.imgur.com/p6YA5k0.png" group-title="🇪🇸 España • 📁 Undefined",Canal 25 TV Barbastro (1080p)
-https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8
-#EXTINF:-1 tvg-id="Canal45Andujar.es@SD" tvg-logo="https://i.imgur.com/yEfSnGt.png" group-title="🇪🇸 España • 📁 Undefined",Canal 45 Andujar (576p)
-https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
-#EXTINF:-1 tvg-id="Canal56Castellon.es@SD" tvg-logo="https://i.imgur.com/pwRVbCz.png" group-title="🇪🇸 España • 📁 Undefined",Canal 56 Castellon (576p) [Not 24/7]
-https://videos.canal56.com/directe/stream/index.m3u8
-#EXTINF:-1 tvg-id="CanalCostaHuelva.es@SD" tvg-logo="https://i.imgur.com/ap4FmYb.png" group-title="🇪🇸 España • 📁 Undefined",CanalCosta Huelva (1080p)
-https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="CancioneroTV.es@SD" tvg-logo="https://i.imgur.com/tbboALa.png" group-title="🇪🇸 España • 📁 Undefined",Cancionero TV (360p)
 http://89.140.229.5/hls1/cancionero.m3u8
-#EXTINF:-1 tvg-id="SalTelevisionCadiz.es@SD" tvg-logo="https://i.imgur.com/7ewYJ4Y.jpg" group-title="🇪🇸 España • 📁 Undefined",Sal Television Cadiz
-https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TEFEivissaiFormentera.es@SD" tvg-logo="https://i.imgur.com/WVVIDoA.png" group-title="🇪🇸 España • 📁 Undefined",TEF Eivissa i Formentera
-https://tef.servertv.online:3268/live/teflive.m3u8
 #EXTINF:-1 tvg-id="Telemotril.es@SD" tvg-logo="https://i.imgur.com/4nspLHb.png" group-title="🇪🇸 España • 📁 Undefined",Telemotril (1080p)
 https://video.telemotril.com/telemotril-channel-1/index.m3u8
-#EXTINF:-1 tvg-id="TelevisionArandadeDuero.es@SD" tvg-logo="https://i.imgur.com/FwIIdKG.png" group-title="🇪🇸 España • 📁 Undefined",Television Aranda de Duero (720p)
-https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8
-#EXTINF:-1 tvg-id="TorrevisionAlhaurindelaTorre.es@SD" tvg-logo="https://i.imgur.com/3Kb01OO.png" group-title="🇪🇸 España • 📁 Undefined",Torrevision Alhaurin de la Torre
-https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVA.es@SD" tvg-logo="https://i.imgur.com/aobkgrS.png" group-title="🇪🇸 España • 📁 Undefined",TVA (Spain) (576p)
 https://streaming007.gestec-video.com/hls/artequatreTVA.m3u8
 #EXTINF:-1 tvg-id="Vision6TV.es@SD" tvg-logo="https://i.imgur.com/TB1wMQ7.jpg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="🇪🇸 España • 📁 Undefined",Vision 6 TV (720p)
@@ -640,7 +643,7 @@ https://server.asilivehd.com:3333/live/huilatvlive.m3u8
 #EXTINF:-1 tvg-id="MarsellaTV.co@SD" tvg-logo="https://i.imgur.com/wwYOa00.png" group-title="🇨🇴 Colombia • 📺 General",Marsella TV
 https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8
 #EXTINF:-1 tvg-id="NuestraTeleInternacional.co@SD" tvg-logo="https://i.imgur.com/JoGQqmP.png" group-title="🇨🇴 Colombia • 📺 General",Nuestra Tele Internacional (1080p)
-http://45.173.231.22:8000/play/a0cr/index.m3u8
+https://stream1.bitred.cl/nuestra-tele/index.m3u8
 #EXTINF:-1 tvg-id="RCNHD2.co@SD" tvg-logo="https://i.imgur.com/SrMPTfc.png" group-title="🇨🇴 Colombia • 📺 General",RCN HD2 (1080p)
 http://181.78.14.26:4000/play/a07m/index.m3u8
 #EXTINF:-1 tvg-id="SatelCanal4.co@SD" tvg-logo="https://i.imgur.com/DCBjzd6.png" group-title="🇨🇴 Colombia • 📺 General",Satel Canal 4
@@ -1822,6 +1825,8 @@ https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
 https://v2.tustreaming.cl/tevex/index.m3u8
 #EXTINF:-1 tvg-id="RadioSuyaiTV.cl@HD" tvg-logo="https://stream-tools.zenomedia.com/content/stations/883465cc-a2ee-418a-972d-2c937707687d/image/?keep=w&lu=1775615385000&resize=350x350" group-title="🇨🇱 Chile • 📁 Culture;Music",Radio Suyai TV (1080p)
 https://cl-2.backend.energeek.cl/RadioSuyai-Neo/index.m3u8
+#EXTINF:-1 tvg-id="LibelulaChileTV.cl@HD" tvg-logo="https://libelulachile.cl/logoTV.png" group-title="🇨🇱 Chile • 📁 Entertainment;Music",LibelulaChile TV (720p)
+https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8
 #EXTINF:-1 tvg-id="ChileChannel.cl@SD" tvg-logo="https://i.imgur.com/F1it6fh.png" group-title="🇨🇱 Chile • 📁 Entertainment;Travel",Chile Channel (720p)
 https://v2.tustreaming.cl/chilechannel/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="🇨🇱 Chile • 📁 Movies;Series",Star Channel (Chile) (720p)
@@ -3606,7 +3611,7 @@ https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_356
 #EXTINF:-1 tvg-id="TelemundoAlDia.us@HD" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-white/telemundo_al_dia_1000x1500_2x3_logo_300dpi_vertical_full_color_logo_xumo-3-copy.png" group-title="🌐 Otros en espanol • 📺 General",Telemundo Al Dia (720p)
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88814573/hls/master.m3u8?ads.xumo_channelId=88814573
 #EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-logo="https://i.imgur.com/j2O4ndp.png" group-title="🌐 Otros en espanol • 📺 General",Telemundo Internacional (1080p)
-http://45.173.231.22:8000/play/a01h/index.m3u8
+http://138.121.15.230:9002/TELEMUNDO/index.m3u8
 #EXTINF:-1 tvg-id="TelemundoInternacional.us@CentralAmerica" tvg-logo="https://i.imgur.com/j2O4ndp.png" group-title="🌐 Otros en espanol • 📺 General",Telemundo Internacional Central America (1080p)
 http://190.60.46.156:8089/TELEMUNDO/index.m3u8
 #EXTINF:-1 tvg-id="TheMontereyChannel.us@SD" tvg-logo="https://i.imgur.com/400m3ow.png" group-title="🌐 Otros en espanol • 📺 General",The Monterey Channel (720p)
