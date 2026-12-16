@@ -8,8 +8,8 @@
   "0047ccb86bcfdaea85c843491daafb307e6591a50e02c47ae1c676b49bcbf137": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: TimeoutError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "0049e1c3dded1f07df48603c659c7936134dfc459cafba0fa97b675dbcfcc700": {
     "consecutive_down": 0,
@@ -290,8 +290,8 @@
   "05ffeb077f884a6b2878be92efc3f6c17a5dec60f0d76c9494f051331aab1bf1": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "Sin respuesta concluyente: URLError",
+    "state": "unknown"
   },
   "0608c68d7cb219f0bcc9e2292b951eaaecb937f9fc1129bdf2bb213576f526ce": {
     "consecutive_down": 0,
@@ -408,10 +408,10 @@
     "state": "up"
   },
   "07ff7ce7bd84400cd361ce6717ad283acd0880b9d59190d2525c4440721e6594": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "080a33a09838916bb0177209f000b93831f6d87132b38a47b936e1d8c080a5d9": {
     "consecutive_down": 0,
@@ -710,8 +710,8 @@
   "0d1a5889568fc194f12ad9445a27e8a2ff527dbccc20111f7e2664ddb72a8a67": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: URLError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "0d3dcad00c9291ae8b88c89292e4ae203ab2f20aa4d69cf0b2b7db27858228ff": {
     "consecutive_down": 0,
@@ -854,8 +854,8 @@
   "10011e695e06cf01f221ec0840fe8558124987c124e43875be9d067d5cd46d75": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 500 (posible bloqueo o fallo temporal)",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "100f3506d4735afb1ecabd87f2fccd7e8751df12c1e9e6014b01ab211f8728ce": {
     "consecutive_down": 2,
@@ -1154,8 +1154,8 @@
   "14e02a1657d8c3f1b8b823b7c009858b631c1ab367b6e649bdd8694ffc0ae9d3": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: TimeoutError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "156a4255b77568483bb5e0d811112b20d0a3e59bad3907a7856ed20d54ed95e8": {
     "consecutive_down": 2,
@@ -1238,8 +1238,8 @@
   "166742b4887edcf7b9eac543907ba45f945f2da1c7e26e212d93841d5d211ece": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "167b6852785ac8be5bacfaf505c0161a7a2bc81e1be67feb012a59a3f50e4edb": {
     "consecutive_down": 0,
@@ -1328,8 +1328,8 @@
   "18235238de7ea858c7e7c3ab9b1eeb2887eb8b7f89c3e68555b4ed2886adceef": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 503 (posible bloqueo o fallo temporal)",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "183173aa8a0cd7e21f2c967cc77bc28243f53ecdd2cc8da813adb50d9d87c1c4": {
     "consecutive_down": 0,
@@ -1434,10 +1434,10 @@
     "state": "up"
   },
   "1aa05ba773c46e582ce70826106b630fad1f0e87504fbb65d9cd75a27feb31be": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "1ab64b6ddeb0e361a4f4815cc0e498fd93420e31cf2902fc163ba7f5f658157a": {
     "consecutive_down": 0,
@@ -1664,8 +1664,8 @@
   "1e334171a5db9974282ec570b4984067fd6defcd24bb040af1db99034ad44596": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: TimeoutError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "1e393aff1857365c09745f6447fae5928785d445ef8d8d2c0975fed9d872c08a": {
     "consecutive_down": 0,
@@ -1920,10 +1920,10 @@
     "state": "down"
   },
   "23f74c473c7d9584a6f90bd21eee76e90aea07f9308ec4d60a342203d3d14387": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "24279f7d98d45f744c033039ca87f24f850423245f77b2be517afdf7aafd37a7": {
     "consecutive_down": 0,
@@ -1992,10 +1992,10 @@
     "state": "unknown"
   },
   "256534e2453554f7277bad795c3026181e3d34d5d97d1dc56d1100e3730a3dfd": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "2574779e47e7c56d6278258695c07a8c83a0e1c79ba19ccd8ad6ae2feae3a638": {
     "consecutive_down": 0,
@@ -2088,10 +2088,10 @@
     "state": "down"
   },
   "26508c85b5e870375b522a32b651b11db474545ab5e263a8196f8183d9427f20": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "2658ea368b9437e427d9976a8fb4274cc979b865b549262485ee97f9552d83ed": {
     "consecutive_down": 0,
@@ -2684,8 +2684,8 @@
   "30aeef528fb21b1e4f50a4fb687d11795c29e5fade04d36f90158ee10af7fcd2": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "30e0f4ca8735ea66a523de252d7052520c67745257500e73e9940465e380d8ef": {
     "consecutive_down": 0,
@@ -3008,8 +3008,8 @@
   "369e0d5d27708079e8445e9d7824f1909b841836af94844e182b4dc1fa148394": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: URLError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "36a3112da1a165f00a663cb473a348da16abcb966514b7209aea27ef8f10feac": {
     "consecutive_down": 0,
@@ -3114,10 +3114,10 @@
     "state": "up"
   },
   "380c95571d1f17304e1772560b314004e2bea444201969cf2851e89163bc4324": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "381135e9304d14722ac94795b46e7395c66019adc0a60c90bf0ce9cb1ac58658": {
     "consecutive_down": 0,
@@ -3300,10 +3300,10 @@
     "state": "up"
   },
   "3bc7f12af9c84dd5a500dee7358d3a54985c13836ee17e94473e55ff39b78a12": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "3bd47db4e7fc0fe1b1bfc9564b7dbf75b5b5601270868901b0b49614bbef4428": {
     "consecutive_down": 2,
@@ -3702,10 +3702,10 @@
     "state": "unknown"
   },
   "4262b57320c55bcadb8bfb7dbc95694bf731176e28595a9fcc2838eec55278b3": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "42672fa9eea91f7f871f7befb7106aaeda2feab6bbf9f8cc123c83e31231ce96": {
     "consecutive_down": 0,
@@ -3758,8 +3758,8 @@
   "42c62c74fcc6973c144f54fca4d2ab501b60e5ef03b0c310b23f2bf5240a5c83": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "42c9a86a2d859a0472fe0a6c6809194c748c9bc3613235a67b10c973f097929f": {
     "consecutive_down": 0,
@@ -4286,8 +4286,8 @@
   "4a78d0456f6582b9c0566bd4391657f3439494b3c8f5782a0b91c4014505be67": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "4ac852140e208b70df6a9bd39056016470a3d6a42f36cdd84c20b80de6630635": {
     "consecutive_down": 0,
@@ -4470,10 +4470,10 @@
     "state": "up"
   },
   "4d91a53c57b613882bd75c91f06a43590fd55e0d7d98d726a79793fe50e4fbfc": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "4dcabd3d017d7cd95d8d994aeedf2326d492d402c1c920423d0c46c0c3524988": {
     "consecutive_down": 0,
@@ -4490,8 +4490,8 @@
   "4e0ace05c5a09adb118fb964ccbb76bcdc3e3d3b4b3e7014b666b60c7229c537": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "4e0b320c5adc0e23376e96855b58e8b1dfc3caf6c9675687cd67614d3a4b2b1e": {
     "consecutive_down": 0,
@@ -4520,8 +4520,8 @@
   "4e3ff73c1388640b28c62a773b888f143fb43d693ec1bb1e74b949e77af2bfd2": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: TimeoutError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "4e8984c02fe922bdc8786f82cb9e7e2b1a44f8efa2de7b8917cd8edf30919315": {
     "consecutive_down": 0,
@@ -4964,8 +4964,8 @@
   "55a3f16404afea8da6642b4cdd291a1b7b43d02abcfcb436730839eb37f40708": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "55b7d4d2ba8c9cce83055de283e031019e17be9b6e381df9121f3ea67ad2c6eb": {
     "consecutive_down": 2,
@@ -5220,10 +5220,10 @@
     "state": "up"
   },
   "58e1db87ced8bac3130ba4a5b41ba058f461802b27a8fecf3594947e1eb036aa": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "58f4ce81928cb61454f886707c8b0ae74cecd033fc2f24aa266e9f81eec82152": {
     "consecutive_down": 1,
@@ -5486,8 +5486,8 @@
   "5c2531d255411839c23c656728e872822043db5042ec2bf4099283fc2bc7dd63": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "5c271ff01c434811786bdc1fd87d726a6a0643729a884bb6139c696ffe761592": {
     "consecutive_down": 0,
@@ -5810,8 +5810,8 @@
   "621d2231bd3a2c82ff26e531ffadcba9a35dddb6c99c72dfa10dc577e00fec6b": {
     "consecutive_down": 1,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: TimeoutError",
-    "state": "unknown"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "62395fa88d0700cb524289bd82a93be5fdb8fdead8c4d7067c3c148010f58485": {
     "consecutive_down": 0,
@@ -6030,10 +6030,10 @@
     "state": "unknown"
   },
   "67416e21df12a3645167667f798a44dad232998e09126c9664d18ef70ff99ca6": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "678d74a4d02a90d2bffe925f9e6629d4d3774b5a24684aca5918d9be615ba6fa": {
     "consecutive_down": 0,
@@ -6320,8 +6320,8 @@
   "6bfa446c4d8189e79c1d7a400fa2c6ef552c34ae266467fe2b6c8dab8770e67a": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 403 (posible bloqueo o fallo temporal)",
+    "state": "unknown"
   },
   "6c02825c21b72558801d7c4026cdc41dc8ca9e03d5769e06309e8a859eb3b7f5": {
     "consecutive_down": 2,
@@ -6482,8 +6482,8 @@
   "6e78a8c661480732d2886bf600b3926b833d6dc7bca73c8c99f3cbf54a05534f": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "Sin respuesta concluyente: URLError",
+    "state": "unknown"
   },
   "6ea9e12660207186cb9a5a5728a586beebac05e46ab7bb11ede249a00dbf51e3": {
     "consecutive_down": 0,
@@ -6662,8 +6662,8 @@
   "70d03fc1b4d5c598da9e0cb11371b59f9d3f5260a84efa6fcf401722aeb06103": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "70e187fb5965347afb847177c90c9cd5898374d7a6f4b6287e57c08e40462e8a": {
     "consecutive_down": 0,
@@ -6746,8 +6746,8 @@
   "71fce04b4ec0af8ded7c505d820410c6fcf322edb223336d68a46f6c077231a0": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "7228be622c1d02f97e8f68f0e652dd05352bfdafe81b7a2a1ee3d0df727761a3": {
     "consecutive_down": 0,
@@ -7004,8 +7004,8 @@
   "76804482e3de02fba43b481f6cf895dc478cd3d3e62ce659b9616b6a918f8836": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: TimeoutError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "7687cb22cfe36703bbd324d6e93adfc1616f4c196e93b1f0e021827385fd0098": {
     "consecutive_down": 0,
@@ -7178,8 +7178,8 @@
   "79679ac5e369145868205e81d895b4bd8f9153a76d990495596cb643402c88e5": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "7969eaa1704e832841c476781af943417d96454ad5798119496e6976158d7649": {
     "consecutive_down": 0,
@@ -7820,8 +7820,8 @@
   "83e05b185658111755edd2b14401c6cbefdf498cb17345f0235fcb497b99422d": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "83eae40ddf501277e0f9ca932f6c9bbd2bff09a06e322951f3b738ff71d60d4c": {
     "consecutive_down": 0,
@@ -8292,10 +8292,10 @@
     "state": "unknown"
   },
   "8ba0e1dd0d0865d7f79fbc9493b8ad1c7c34dd30ccfa4a1926adb3092c18f360": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "8badcb8029b4bfea33dc7d9cf903ab5f2fd8082b75b9eea7313419ab9b5effdc": {
     "consecutive_down": 0,
@@ -8484,10 +8484,10 @@
     "state": "up"
   },
   "8ea173475bf34a7aba9570fd188864dfa9144c01934c177523b91c44c0871063": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "8ed2e0fa24e49fb6091890560455b1f4541eccc6f30d60d8363fad48549059b2": {
     "consecutive_down": 0,
@@ -8618,14 +8618,14 @@
   "9084a2fd256261fc5f2c0217c1065dcfd0e218e39dff9e0d8b2bc88895ba1017": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "Sin respuesta concluyente: URLError",
+    "state": "unknown"
   },
   "909c8ae6d6b99fb7b3b88e81f028d15fecfea1c420aa7fc3bf16341510077529": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "90b8dfd68eed532811a99441c650280bc8f08c95bec3497c56b0821b757f48e6": {
     "consecutive_down": 0,
@@ -8766,10 +8766,10 @@
     "state": "down"
   },
   "92ebe9dd4bc51ccb1961c033b8833669643341050272f80a26dbc7d224f957bb": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "92ee99f5968d492a12ed078b5f2aebf853be76148d741dad72473de93fb9755e": {
     "consecutive_down": 2,
@@ -8798,8 +8798,8 @@
   "932fd425e00eecf26c0947b625b8497c79a0bdc8f54f950ca030cc301b6d824d": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: TimeoutError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "9349e91c865d753c3f42a434c387a337e52ce50915e6c77da2a67714d59e8da2": {
     "consecutive_down": 2,
@@ -8894,8 +8894,8 @@
   "945df91a0df765e447b6db2529c971831c141756026a0b5d7960e8f41e9aeefe": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "Sin respuesta concluyente: TimeoutError",
+    "state": "unknown"
   },
   "94889d5b47b131152a0e91165e1c6b56bd0ca03b6622f16b93b89500bfa20bf8": {
     "consecutive_down": 0,
@@ -8918,8 +8918,8 @@
   "94a3a8a8140464b168a5c4e056cfed4983dee1290b82e1bd015917095331a2d5": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "Sin respuesta concluyente: URLError",
+    "state": "unknown"
   },
   "94c435abc05aa9aa8645c600d4046ea069203855a7cee8121e24d1a97577b611": {
     "consecutive_down": 0,
@@ -8988,10 +8988,10 @@
     "state": "up"
   },
   "95a674baed777d12e04c93ad42596553d52ce3246a588e26465debf64aacd022": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "95cba4a8a2c37814ed6c772f8d94abe092f1d42e0599c84bbcfe12c1e1e8c6e8": {
     "consecutive_down": 2,
@@ -9110,8 +9110,8 @@
   "977fa96bb8897ce3ceeb51a97f7df823b544fe6b79c7bd592a5b48ca45db39b3": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "97a331730c896566aaf78dc73da94391f28e523907aa4e7c3510f20375f256c3": {
     "consecutive_down": 0,
@@ -9264,10 +9264,10 @@
     "state": "up"
   },
   "9ae7bc29aa80e87530aca35d99704b77de973aa0a49170c82bccde271c6e7fda": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "9aec0971a635cc7b1ed47fa64f538971b61e9b9e4567925ad63dd3c0c1b72c13": {
     "consecutive_down": 0,
@@ -9288,10 +9288,10 @@
     "state": "up"
   },
   "9b74351e927f7b3b5408b05094f1f2fbfa9b8d356a310844bef411169774c157": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "9b7c72e06d19ad08ae289fdc5d0b5889b6a0e7f9347dd2e589a422ff1505044b": {
     "consecutive_down": 2,
@@ -9326,8 +9326,8 @@
   "9bea7125238ec92eb087262a8e1e442c1157c3e4e6fcf00907dd535052ebfbb0": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "9c397565ea2e41ecbfb33a424e10929726a82fa02351d780fae299cf2e24fe8e": {
     "consecutive_down": 0,
@@ -9500,8 +9500,8 @@
   "9f108f3814b88b47f0d52cf5c24cdf5ee8115dc7215198c81bf014846af0e4fd": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "9f2be5a955a6edf2d4a5166be465e183ecd790e4d6ea3c0f7f3d7f91caa934f3": {
     "consecutive_down": 0,
@@ -9548,8 +9548,8 @@
   "9f7e935f084b94b6e3e284374b12505d4fd6137930443e5294411c88a8acb688": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "9f9787d9651fc85d29b9a528e88eb57343358f78ee4685b948fe7dabba2f4d48": {
     "consecutive_down": 0,
@@ -9792,16 +9792,16 @@
     "state": "down"
   },
   "a3a095fe9a162e351a45d53df9b1aeb59fbdc08b00bd65f4e4e7880b64acc6bd": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "a44100497838de12966a508bfa55b8430d05e03c1c80d6f13a44e9b39abf525a": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "a4434b032195d45e62bd9c9bdfb906f6c38269eea872160f62f68078999b3789": {
     "consecutive_down": 0,
@@ -10092,10 +10092,10 @@
     "state": "unknown"
   },
   "aa18b52e8f3ab63462245741441054d291e5508b12454267ec331e7f6c109ec9": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "aa22f26a6f1a83900e01bd0a7cafa58fd525676ae19bff6c00a374ae8f38b9ca": {
     "consecutive_down": 0,
@@ -10458,10 +10458,10 @@
     "state": "down"
   },
   "b1aee725678c48fbe6fc4f555e52cfb21afcbca971c00cacc092860c6fa6aa13": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "b1cd4519b997cb901c40029b0aa1bc6f8d8416eb56b2b791d08b32a0c1a68ee7": {
     "consecutive_down": 0,
@@ -10526,8 +10526,8 @@
   "b314b3487e9001875a364d802c452cc35af3b0d2739cd592bbfdd8aa01f5bfe0": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 403 (posible bloqueo o fallo temporal)",
+    "state": "unknown"
   },
   "b33a8418786dc5f8a1d9d302611572549317c9e89b817f279d327a549bb3c824": {
     "consecutive_down": 0,
@@ -10598,14 +10598,14 @@
   "b3fac49ede778a61f6ae4042bbb44b96a1ac6f894d3470e14a1449314c67c64c": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "b3fae0e020c6f740bf771cb22cf2f5c61954e9d5a09465c3f540e86366527fdd": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "b40a044a700aa54076e41d0c1d38195b55214e7509e9efebcabf95f9391b61d9": {
     "consecutive_down": 0,
@@ -10622,8 +10622,8 @@
   "b41b7652dfc9809521bf2d36a93b02ceef275d437a2e78c65c72c30b2613afce": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "b41eb082435fb3b49a6192e16e76e67b891bdcb767c102eb132a4629d64434be": {
     "consecutive_down": 2,
@@ -10856,8 +10856,8 @@
   "b8a758f56c9423559a2a04068277e604cd40a02592c97254c560940d9a4b52a2": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "b8bc04126ef2e0c6161fa406f4764292d4663c31852cc95e14f72d05edf88b1b": {
     "consecutive_down": 0,
@@ -10998,16 +10998,16 @@
     "state": "down"
   },
   "ba9260e70049aa046d23bc7276e6ea5cbcff5855233b338195dd855da93c2037": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "babf51b7684112c241be8978ff50624f353cc65b70615328e7934ba1e81ef674": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "bad7d1fce4a178d0ef3430d483dfb2c26932993d124c9efa760a34b9b6d4deab": {
     "consecutive_down": 2,
@@ -11052,10 +11052,10 @@
     "state": "up"
   },
   "bb74ab5f16baba914e61fa701fa99362867855a1d81375d538f58d8209af3fac": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "bb77a130c474ac7d1eaa775c2e5f18fd2bc2d27a180cce3030519127ae52a4fc": {
     "consecutive_down": 0,
@@ -11106,10 +11106,10 @@
     "state": "up"
   },
   "bc1eaca8ce169432c75f2bc4b4ce4cabf8acc021a1ae6cb9ba00b7af7c25482f": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "bc2fed931fa014d6e80f55defe672ca1196e351a2ce201aaab8e585fc1098e40": {
     "consecutive_down": 2,
@@ -11240,14 +11240,14 @@
   "bd50e97575684656919570f0533721d23e9058be79327ca8ef7d03e89e9fc800": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "Formato de stream no reconocido",
+    "state": "unknown"
   },
   "bd7210b1cadd37be7463e93e941d3524090842bffc7f014e510e4e02fc3544ee": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "bd9ff637e3bd1e671620b9d311d17aad9bbcdd349b708b85341e66bcb20dbb17": {
     "consecutive_down": 0,
@@ -11304,10 +11304,10 @@
     "state": "up"
   },
   "bea93a95594a82be43becf6a5ad088517f6ccba252e4dd32513681877413613c": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "bec820c667acb34a2a52ec1d99e14b8e27b2f88522210b7b5721eeffef6ca733": {
     "consecutive_down": 0,
@@ -11322,10 +11322,10 @@
     "state": "up"
   },
   "bf010e370fb3ded563403b5bf4440ff181ca5bce21a6fb04cfb683ad58f2ddf6": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "bf0c50d82a3c174dd16cbf7d58da433d19671cef129469da6a74628128ee0572": {
     "consecutive_down": 0,
@@ -11600,8 +11600,8 @@
   "c385e431f9a8415c6aefd02792153fe792e7c0c9e8ed3f62c8c91267163f59b3": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "Formato de stream no reconocido",
+    "state": "unknown"
   },
   "c398bb93f287b8438d272cd17dc624632ba673e6aceb855552e90fcf901d16b5": {
     "consecutive_down": 0,
@@ -11792,8 +11792,8 @@
   "c6bf93fc6cc7565ef8830a1dfe724481f89e099a6eaf2f413e9afd8a5580657f": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: TimeoutError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "c6cfa3e76ffd7f6b5155e002b10789572156b01577903807eef58dda4fe28d38": {
     "consecutive_down": 0,
@@ -11894,8 +11894,8 @@
   "c82acd202021fa15ea9e78f8ca13c92a5e916f790f5e976c7853571689e00e29": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "c85e624528e9c1fcfff98636f94bb76bf9c28a85c72c367547d28fc347075651": {
     "consecutive_down": 0,
@@ -11990,8 +11990,8 @@
   "c9934af4a5d4674b3fe9a680d853c783cce939cb2de998eff9e3053dadf5bf24": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "c9b2bc0b05da3f131d4fca690b822db751e0a3af04c09b7e9cd482f7507537ee": {
     "consecutive_down": 0,
@@ -12086,8 +12086,8 @@
   "cb69ca45ff48334da075c06dc4b9849a89a3277957c1c5e2b5a7a5202592f320": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: URLError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "cb6e79ac3c6be61f5d4b3a86925d9a727ed85f42446ab1aa5d72095eb9c999a1": {
     "consecutive_down": 0,
@@ -12404,14 +12404,14 @@
   "d09f6fc11a01ade65629770db5c09661bd80951f3f1199283316de748af2c639": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "d0a82e5a38062b55db4b46dd7fcee8a944b4200798c4a67e56b102f8d65e4035": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 403 (posible bloqueo o fallo temporal)",
+    "state": "unknown"
   },
   "d0ab1138c09456b6f0a102cc8913702c044c5aaed3ae4e09a7775539a6d266a0": {
     "consecutive_down": 0,
@@ -12848,8 +12848,8 @@
   "d616b60f90b4cc00913a754b7c89e1dd2c6ed1d01502583eacdd0a72c05506fd": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: URLError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "d6442978871c1fc550e00025e5e94eacc3dc8c38f04135cbb21d6d74388f2ee4": {
     "consecutive_down": 0,
@@ -12948,10 +12948,10 @@
     "state": "unknown"
   },
   "d7ecd261bd3509d60c5f31dc5b870d2a21b2a6ab1e1fdefe86edfc3a9e898361": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "d7f86e2d85a58537b8593f34e9fb55e9350f72ea5064344ca4232239f9e2f5f5": {
     "consecutive_down": 1,
@@ -14528,8 +14528,8 @@
   "f10c49fa80f4cc4c6e91be3d99d59e5ffa6ed8abb1406470feeda93959dfbc79": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: URLError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "f12b1177f8842b9a8c6b62d9ab5d60dca7505b0bfb58f6eb92ceaec5705a3ccd": {
     "consecutive_down": 0,
@@ -14786,8 +14786,8 @@
   "f452a5c5e35e2fca809b3f3d7d8faf9e314d4dc27aa5add0ab7692cb824e5bb0": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "f4631f6e50f8a4b328fe0c4d927022fa95680c3625158353002a96ab8d3a5503": {
     "consecutive_down": 0,
@@ -14808,10 +14808,10 @@
     "state": "up"
   },
   "f4c8427b828d1f5c1d4717824c0f181ab6633e5563ef512dbc4c7a91bff6dacb": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "f4d37acb3ffe9862a1f01c3fdc877efd40fdd70da1709c41505f3b17b175fc76": {
     "consecutive_down": 0,
@@ -14828,8 +14828,8 @@
   "f4ee0703af1bd120df4ad1bf6b7c5a77a87a7a6e433d4b0c23a4c7f49ca2c5f3": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "f5361171883c7f93cc34eff13e4340d68045a7beb2f69f87a7700063e950a54e": {
     "consecutive_down": 2,
@@ -14874,10 +14874,10 @@
     "state": "down"
   },
   "f5c4a320ecb516b86a413a0589b381158084e4c60fda9256c04481d48fc111e6": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "f5cd2a2900da3ecd0e5532d29e492327fe4a5100d85bf2c737bbdc25c2161fdc": {
     "consecutive_down": 0,
@@ -15078,10 +15078,10 @@
     "state": "unknown"
   },
   "f8e1d568641c57711bece427992b2333b3c2694e348aff5ab2dfb00889f82cf0": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "f8e5d343afd5e0b8dd01c89509681c678da3dc4e2eb5ab45770633af3105a35d": {
     "consecutive_down": 0,
@@ -15182,8 +15182,8 @@
   "fa1e5883b7f0842d3374dbcf01a20f58a391bd7c082cdb8d5dc77ffc89e9b39b": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
+    "reason": "HTTP 404",
+    "state": "down"
   },
   "fa32cdc4a66aa393f24d945c4dcd48340057b87e57b6c4944c9941c6e90b27d0": {
     "consecutive_down": 0,
@@ -15324,10 +15324,10 @@
     "state": "up"
   },
   "fc4cf2b9ab76b4638abc938dac2c04551d1e34d07e9ad43c5981cc6ce9966be0": {
-    "consecutive_down": 1,
+    "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "HTTP 404",
-    "state": "down"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "fc606397648997179b6ea1caf9ee9b9633ce29ef4099172fd980fb2b85b98446": {
     "consecutive_down": 0,
@@ -15338,8 +15338,8 @@
   "fc68eab07561d17e02d3e37d84fbeb18a4a08657969bb22ca9b6450b6074c8ea": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: URLError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "fc84573c00735eab1e638ff7aa07dbb50cc4837ad2a5d402eb73dbe23d468355": {
     "consecutive_down": 2,
@@ -15386,14 +15386,14 @@
   "fd84f235b8b1a3a192e51426600c3bef554dc8ad04b6e2132635d609273fe3b9": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Manifiesto y segmento accesibles",
-    "state": "up"
-  },
-  "fd9bf3545734d77b8e8dbd2bc21242633edeb67a7815134199a155b04254a8af": {
-    "consecutive_down": 1,
-    "date": "2026-12-16",
     "reason": "HTTP 404",
     "state": "down"
+  },
+  "fd9bf3545734d77b8e8dbd2bc21242633edeb67a7815134199a155b04254a8af": {
+    "consecutive_down": 0,
+    "date": "2026-12-16",
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "fda6ff3fa9774d25fb179cfa8f8df0fe1905ce18b74e955f98558ac753860c6b": {
     "consecutive_down": 0,
@@ -15464,8 +15464,8 @@
   "fe2b4285ed9d33aef2e49e12e36c46388b1834586b85667e21c52093aaa052d0": {
     "consecutive_down": 0,
     "date": "2026-12-16",
-    "reason": "Sin respuesta concluyente: TimeoutError",
-    "state": "unknown"
+    "reason": "Manifiesto y segmento accesibles",
+    "state": "up"
   },
   "fe36958452a87652dad8c1715b485cf7adb43774e4e009c71c5021cca0d26f2c": {
     "consecutive_down": 0,
