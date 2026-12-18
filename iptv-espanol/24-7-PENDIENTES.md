@@ -30,5 +30,6 @@ Estas series NO se inventan ni se mezclan con canales de género. Se incorporar�
 - Malcolm
 - Alf
 - El Príncipe del Rap
+- La Rosa de Guadalupe
 - El secreto de Feriha
 - Rebelde
