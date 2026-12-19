@@ -18,8 +18,8 @@
     },
     "playlist.m3u8": {
       "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
-      "sha256": "c9cb0d1facb044920b7ce10a85473c04ed1349474416a6c8eec261c6717ade44",
-      "entradas": 2190
+      "sha256": "6f2b6894723784c412307e3b2fa353fee5e3a46f6a6433e465f4ff3c94be2a2d",
+      "entradas": 2201
     },
     "kids.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/kids.m3u",
