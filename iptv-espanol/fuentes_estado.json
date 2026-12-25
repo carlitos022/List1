@@ -38,8 +38,8 @@
     },
     "index.m3u": {
       "url": "https://iptv-org.github.io/iptv/index.m3u",
-      "sha256": "daf0f8cf9216b0fb32d7360811b4b879a32ad4237fc27df88a9ce626434eea9f",
-      "entradas": 11482
+      "sha256": "59462029395378a527a95670313c748ebcbb2d2fe7ebbb34d66326bf54b110b2",
+      "entradas": 11484
     },
     "mx_pluto.m3u": {
       "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx_pluto.m3u",
