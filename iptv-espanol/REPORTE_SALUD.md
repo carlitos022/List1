@@ -1,18 +1,18 @@
 # Auditoría de disponibilidad IPTV
 
-Fecha UTC: 2026-12-26
-URLs únicas probadas: 1770
-Con segmento/manifiesto válido: 1419
-Fallo comprobado en esta pasada: 58
-Indeterminado (timeout, geobloqueo u otros): 293
-URLs con fallo reiterado confirmado: 488
+Fecha UTC: 2026-12-27
+URLs únicas probadas: 1758
+Con segmento/manifiesto válido: 1418
+Fallo comprobado en esta pasada: 41
+Indeterminado (timeout, geobloqueo u otros): 299
+URLs con fallo reiterado confirmado: 500
 
 La prueba verifica acceso desde GitHub Actions, no reproducción mundial ni 24 horas continuas.
 Solamente se excluyen enlaces que fallan de forma concluyente en dos días de auditoría.
 
 ## Listas con comprobación positiva reciente
 
-- tv-verificada.m3u: 1790 entradas
+- tv-verificada.m3u: 1794 entradas
 - 24-7-verificados.m3u: 85 entradas
 - peliculas-verificadas.m3u: 56 entradas
 - series-verificadas.m3u: 50 entradas
@@ -24,4 +24,4 @@ Solamente se excluyen enlaces que fallan de forma concluyente en dos días de au
 | 24-7.m3u | 87 | 85 | 0 | 2 |
 | peliculas.m3u | 63 | 56 | 0 | 7 |
 | series.m3u | 52 | 50 | 0 | 2 |
-| tv.m3u | 1770 | 1419 | 58 | 293 |
+| tv.m3u | 1758 | 1418 | 41 | 299 |
