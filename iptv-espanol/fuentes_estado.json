@@ -3,18 +3,18 @@
   "fuentes": {
     "spa.m3u": {
       "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
-      "sha256": "3bc6c6ae50533423aa29a1aca6129625d3cd92728bebf6391e6a32f06c671afb",
-      "entradas": 2432
+      "sha256": "12f8bc1c04909d8b9a1cf55923438857386f0d83e393c96c8cd82f449bb2884b",
+      "entradas": 2431
     },
     "movies.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
-      "sha256": "0d82c6420b8e754883ea08737adab29186d22b187fb1f99ec756eae11b106381",
-      "entradas": 720
+      "sha256": "9b9dcc263fc5afa117e94b7e44ebf3dd94fef2e2f7a7aa768a0c492677ed8a92",
+      "entradas": 718
     },
     "series.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/series.m3u",
-      "sha256": "2f9172a9574020bdc1aa179bb78770e7c3226333cdc3197b3e05334297e0d232",
-      "entradas": 457
+      "sha256": "1168fc9413bdee20d808ce5a78543be4aca6c30d4c602a8999f9f14e4f0ce1f2",
+      "entradas": 455
     },
     "playlist.m3u8": {
       "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
@@ -23,8 +23,8 @@
     },
     "kids.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/kids.m3u",
-      "sha256": "6d89fe30896760f61cba1680b5e8ba0eeb6d85853a7588eb6ad04f1fece31e28",
-      "entradas": 426
+      "sha256": "88b3b16dfad3a7f55a901ac223a40e005a985034d806d628d1535ac4dc1cffcc",
+      "entradas": 424
     },
     "animation.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/animation.m3u",
@@ -38,8 +38,8 @@
     },
     "index.m3u": {
       "url": "https://iptv-org.github.io/iptv/index.m3u",
-      "sha256": "445ec00f8d8b9346c4ef488cd338da4c272502de940737491e290a448351469b",
-      "entradas": 11148
+      "sha256": "ea3a440fd5e6ffa219f7b8d78277a1ec8595530678d4b5f483ebccd1ce6f35e8",
+      "entradas": 11128
     },
     "mx_pluto.m3u": {
       "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx_pluto.m3u",
