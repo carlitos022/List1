@@ -3,17 +3,17 @@
   "fuentes": {
     "spa.m3u": {
       "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
-      "sha256": "c50470797e8333e1fcd71a62bf2ad33e10065bca852eb525d0bcf0212327e680",
-      "entradas": 2434
+      "sha256": "3bc6c6ae50533423aa29a1aca6129625d3cd92728bebf6391e6a32f06c671afb",
+      "entradas": 2432
     },
     "movies.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
-      "sha256": "51e731c004e091a59a50a327bb3e6cea2dea622031a12b34afe4d345fc558d1d",
-      "entradas": 717
+      "sha256": "0d82c6420b8e754883ea08737adab29186d22b187fb1f99ec756eae11b106381",
+      "entradas": 720
     },
     "series.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/series.m3u",
-      "sha256": "b9edeaaa4e19e21f50a33e2ed0be5e3d8b8739c533349681a65e9cac5f65ae2e",
+      "sha256": "2f9172a9574020bdc1aa179bb78770e7c3226333cdc3197b3e05334297e0d232",
       "entradas": 457
     },
     "playlist.m3u8": {
@@ -33,13 +33,13 @@
     },
     "comedy.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/comedy.m3u",
-      "sha256": "d216c09c186317657b790188fee8d1f6b481d9c314b1d0ba5f03cb736097c53a",
-      "entradas": 183
+      "sha256": "fb3b690a5eb42babd7ecf4d3c8ecdb2596e86fb8dd13d018be80bcde56705394",
+      "entradas": 184
     },
     "index.m3u": {
       "url": "https://iptv-org.github.io/iptv/index.m3u",
-      "sha256": "5eae6d3c74c0b5919f1cfac143d9d0b922cdbf4582095ebe22763d24cf448c25",
-      "entradas": 11124
+      "sha256": "445ec00f8d8b9346c4ef488cd338da4c272502de940737491e290a448351469b",
+      "entradas": 11148
     },
     "mx_pluto.m3u": {
       "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx_pluto.m3u",
