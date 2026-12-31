@@ -1,6 +1,6 @@
 # Disponibilidad de canales monoserie
 
-Auditoría UTC: 2026-12-30
+Auditoría UTC: 2026-12-31
 
 La clasificación temática viene de las fuentes oficiales/catálogo editorial.
 La prueba HLS indica acceso desde GitHub, no transmisión continua ni acceso en Ecuador.
@@ -16,7 +16,7 @@ La prueba HLS indica acceso desde GitHub, no transmisión continua ni acceso en 
 | 📺 24/7 • Anime | Dragon Ball 24/7 |  | unknown |
 | 📺 24/7 • Anime | Dragon Ball Z 24/7 |  | unknown |
 | 📺 24/7 • Anime | Los Caballeros del Zodiaco 24/7 |  | unknown |
-| 📺 24/7 • Anime | Naruto 24/7 | Naruto.us@US | unknown |
+| 📺 24/7 • Anime | Naruto 24/7 | Naruto.us@US | up |
 | 📺 24/7 • Anime | Naruto 24/7 | Naruto.us@US | up |
 | 📺 24/7 • Anime | Naruto 24/7 | Naruto.us@Brazil | unknown |
 | 📺 24/7 • Anime | Naruto 24/7 | Naruto.us@Germany | unknown |
