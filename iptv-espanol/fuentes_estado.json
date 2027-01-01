@@ -3,17 +3,17 @@
   "fuentes": {
     "spa.m3u": {
       "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
-      "sha256": "44359ffa1f0f7141f11b8f109aedbc993aba9a323d5ae956295f6cca38e69dd2",
-      "entradas": 2451
+      "sha256": "8a55d32ee1a6a984b1999764e023c5b49101dc4cf4bc2048604b014c38c29b4a",
+      "entradas": 2456
     },
     "movies.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
-      "sha256": "5b24c6e0fe220cd1d02db43be0646af23e38576f114c38ca29c70fef0489ab70",
-      "entradas": 733
+      "sha256": "557790a81aa94b5fb5d4fef0295d9cee2b8035526ed2d215cc4ad8e2dc3fb1d0",
+      "entradas": 734
     },
     "series.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/series.m3u",
-      "sha256": "05cc54babb5c7e2230ccc00f466c094974f34a4f1c145267d5088a606cbda22d",
+      "sha256": "866134998be47ede7a04cf90c55028ae2fba4da678511d49970120b33b1a0e28",
       "entradas": 459
     },
     "playlist.m3u8": {
@@ -23,12 +23,12 @@
     },
     "kids.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/kids.m3u",
-      "sha256": "63bd62f65554ec27da98a56fb58bc2add787b5c6015329f98669510316c0a86c",
+      "sha256": "d849696bcef7c98eded9b906c8276871e776bc023d62a671ce0110d8119af850",
       "entradas": 432
     },
     "animation.m3u": {
       "url": "https://iptv-org.github.io/iptv/categories/animation.m3u",
-      "sha256": "4b4793118281130058a4c4556a1d8433db8740a9f658269d0e2b993c3b804f46",
+      "sha256": "b3c92c9adcee1bb3f967fa87b2adecef8b724546ef64fe8f2f51fb182ca04eac",
       "entradas": 172
     },
     "comedy.m3u": {
@@ -38,8 +38,8 @@
     },
     "index.m3u": {
       "url": "https://iptv-org.github.io/iptv/index.m3u",
-      "sha256": "4de4165befb4183a97feaa058a27ee478bf46695ca102395b0b6a4ef9c0b7894",
-      "entradas": 11206
+      "sha256": "b0eb3c1f65011bd515ac355b3717484b1acdcee1c005cbea50dc97dd98b35ed9",
+      "entradas": 11211
     },
     "mx_pluto.m3u": {
       "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx_pluto.m3u",
